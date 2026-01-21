@@ -1,0 +1,63 @@
+{
+  "name": "kora-rent-reclaimer",
+  "version": "1.0.0",
+  "description": "Automated rent reclaim bot for Kora node operators on Solana",
+  "main": "dist/index.js",
+  "bin": {
+    "kora-reclaim": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "daemon": "ts-node src/index.ts --daemon",
+    "daemon:telegram": "ts-node src/index.ts --daemon --telegram",
+    "daemon:auto": "ts-node src/index.ts --daemon --telegram --auto-reclaim",
+    "cli": "ts-node src/cli/index.ts",
+    "bot": "ts-node src/bot/index.ts",
+    "dashboard": "ts-node src/dashboard/server.ts",
+    "create-test-accounts": "ts-node scripts/create-test-accounts.ts",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "clean": "rm -rf dist data logs"
+  },
+  "keywords": [
+    "solana",
+    "kora",
+    "rent",
+    "reclaim",
+    "paymaster",
+    "gasless"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/spl-token": "^0.4.9",
+    "@solana/web3.js": "^1.98.0",
+    "better-sqlite3": "^11.7.0",
+    "bs58": "^6.0.0",
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "node-cron": "^4.2.1",
+    "node-telegram-bot-api": "^0.66.0",
+    "ora": "^5.4.1",
+    "table": "^6.9.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/bs58": "^4.0.4",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.10.5",
+    "@types/node-cron": "^3.0.11",
+    "@types/node-telegram-bot-api": "^0.64.7",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
