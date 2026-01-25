@@ -160,7 +160,7 @@ On Solana, every account must maintain a minimum balance (rent) to stay alive. W
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/kora-rent-reclaimer.git
+git clone https://github.com/z0neSec/kora-rent-reclaimer.git
 cd kora-rent-reclaimer
 
 # Install dependencies
